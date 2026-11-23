@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: RemoveTooltipOpacity
+## Notes: Makes tooltip backgrounds fully opaque instead of see-through in WoW: Forever.
+## Author: dilapper
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+
+RemoveTooltipOpacity.lua
