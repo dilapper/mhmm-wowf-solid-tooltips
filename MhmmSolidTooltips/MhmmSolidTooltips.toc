@@ -2,7 +2,7 @@
 ## Title: Mhmm Solid Tooltips
 ## Notes: Makes tooltip backgrounds fully opaque instead of see-through. A WoW Forever Addon created by and for the Mhmm Guild, developed using AI. These Addons are simple, lightweight and QOL.
 ## Author: dilapper
-## Version: 1.1.0
-## IconTexture: Interface\Icons\INV_Misc_Note_01
+## Version: 1.1.1
+## IconTexture: Interface\AddOns\MhmmSolidTooltips\icon.tga
 
 MhmmSolidTooltips.lua
