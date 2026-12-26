@@ -15,12 +15,12 @@ local function MakeOpaque(tooltip)
     end
 
     -- Solid layer underneath, so nothing shows through regardless of the template
-    if not tooltip.rtoBackground then
+    if not tooltip.mstBackground then
         local bg = tooltip:CreateTexture(nil, "BACKGROUND", nil, -8)
         bg:SetColorTexture(0, 0, 0, 1)
         bg:SetPoint("TOPLEFT", tooltip, "TOPLEFT", 3, -3)
         bg:SetPoint("BOTTOMRIGHT", tooltip, "BOTTOMRIGHT", -3, 3)
-        tooltip.rtoBackground = bg
+        tooltip.mstBackground = bg
     end
 end
 
@@ -36,8 +36,8 @@ local tooltipNames = {
 
 local function Hook(name)
     local tooltip = _G[name]
-    if tooltip and not tooltip.rtoHooked then
-        tooltip.rtoHooked = true
+    if tooltip and not tooltip.mstHooked then
+        tooltip.mstHooked = true
         tooltip:HookScript("OnShow", MakeOpaque)
         if tooltip.HasScript and tooltip:HasScript("OnTooltipSetItem") then
             tooltip:HookScript("OnTooltipSetItem", MakeOpaque)
