@@ -1,3 +1,5 @@
+<img src="icon.png" alt="Mhmm Solid Tooltips icon" width="128">
+
 # Mhmm Solid Tooltips
 
 Makes tooltip backgrounds fully opaque, so you can read them over busy scenes.
